@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orbiter SwiftUI UI"
+  short_description: "Linear-like SwiftUI app design system"
+  default_prompt: "Use $orbiter-swiftui-ui to build a polished Linear-like SwiftUI app surface."
